@@ -1,2 +1,8 @@
 Module 3/survey_data_eda_cleaned.csv
 Module 3/cleaned_survey_data.csv
+Module 4/survey_data.csv
+Module 4/survey-data.sqlite
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
